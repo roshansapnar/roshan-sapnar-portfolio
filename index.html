@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Roshan Sapnar — Mechanical Engineering student, technology enthusiast and aspiring engineer.">
+  <meta name="theme-color" content="#090909">
+  <title>Roshan Sapnar | Personal Portfolio</title>
+  <style>
+    :root{--bg:#090909;--panel:#121212;--panel2:#181818;--gold:#d6ad55;--gold2:#f1d38b;--text:#f5f2eb;--muted:#aaa49a;--line:rgba(214,173,85,.22);--max:1120px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(9,9,9,.9);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .nav{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:.08em}.brand span{color:var(--gold)}
+    .links{display:flex;gap:25px;align-items:center}.links a{font-size:.9rem;color:var(--muted);transition:.2s}.links a:hover{color:var(--gold2)}
+    .menu{display:none;background:none;border:1px solid var(--line);color:var(--gold);padding:8px 12px;border-radius:8px;font-size:1.1rem}
+    .hero{min-height:calc(90vh - 72px);display:grid;grid-template-columns:1.25fr .75fr;align-items:center;gap:50px;padding:75px 0}
+    .eyebrow{color:var(--gold);font-size:.78rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase}
+    h1{font-size:clamp(3rem,7vw,5.8rem);line-height:1.02;letter-spacing:-.055em;margin:18px 0}
+    h1 span{color:var(--gold)}.lead{max-width:620px;color:var(--muted);font-size:1.1rem}
+    .actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 20px;border-radius:8px;font-weight:700;border:1px solid var(--gold);transition:.2s}
+    .btn.primary{background:var(--gold);color:#111}.btn:hover{transform:translateY(-2px);box-shadow:0 8px 28px rgba(214,173,85,.15)}.btn.outline{color:var(--gold)}
+    .hero-card{border:1px solid var(--line);border-radius:22px;background:linear-gradient(145deg,#1b1a17,#0d0d0d);padding:32px;min-height:350px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 25px 80px rgba(0,0,0,.35)}
+    .monogram{width:105px;height:105px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold2);font-family:Georgia,serif;font-size:2.4rem;margin:auto}
+    .hero-card h2{text-align:center;margin:24px 0 2px}.hero-card p{text-align:center;color:var(--muted);margin:0}.card-foot{border-top:1px solid var(--line);padding-top:18px;display:flex;justify-content:space-between;color:var(--gold2);font-size:.8rem;letter-spacing:.08em}
+    section{padding:85px 0;border-top:1px solid rgba(255,255,255,.06)}.section-head{margin-bottom:35px}.section-head h2{font-size:clamp(2rem,4vw,3rem);margin:8px 0}.section-head p{color:var(--muted);margin:0}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px}.about-copy{color:var(--muted)}.facts{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    .fact,.skill,.project,.contact-card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px}.fact small{display:block;color:var(--gold);text-transform:uppercase;letter-spacing:.12em;font-size:.7rem}.fact strong{display:block;margin-top:7px}
+    .skills{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.skill h3{margin:0 0 8px;color:var(--gold2)}.skill p{margin:0;color:var(--muted);font-size:.93rem}
+    .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.project .tag{font-size:.72rem;color:var(--gold);letter-spacing:.12em;text-transform:uppercase}.project h3{margin:10px 0 7px}.project p{color:var(--muted);margin:0}
+    .timeline{border-left:1px solid var(--gold);padding-left:24px;margin-left:8px}.timeline-item{position:relative;padding:0 0 25px}.timeline-item:before{content:"";position:absolute;width:9px;height:9px;border-radius:50%;background:var(--gold);left:-29px;top:8px}.timeline-item h3{margin:0}.timeline-item p{color:var(--muted);margin:5px 0}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px}.contact-card p{color:var(--muted)}.contact-links{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+    footer{padding:28px 0;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    .gold{color:var(--gold2)}.note{font-size:.82rem;color:#8f897e;margin-top:20px}
+    @media(max-width:800px){.hero{grid-template-columns:1fr;min-height:auto;padding:65px 0}.hero-card{min-height:280px}.about-grid,.contact-grid{grid-template-columns:1fr}.skills{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:600px){.wrap{width:min(100% - 28px,var(--max))}.nav{height:64px}.menu{display:block}.links{display:none;position:absolute;top:64px;left:0;right:0;background:#101010;border-bottom:1px solid var(--line);padding:18px 24px;flex-direction:column;align-items:flex-start}.links.open{display:flex}.skills,.projects,.facts{grid-template-columns:1fr}section{padding:65px 0}h1{font-size:3.35rem}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home">ROSHAN<span>.</span></a>
+    <button class="menu" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="links" id="navLinks">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <div class="wrap hero" id="home">
+    <div>
+      <div class="eyebrow">Personal Portfolio · Mechanical Engineering</div>
+      <h1>Roshan<br><span>Sapnar.</span></h1>
+      <p class="lead">A curious engineering student exploring the world of mechanical design, technology and practical problem-solving. I’m building my skills one project at a time.</p>
+      <div class="actions"><a class="btn primary" href="#projects">Explore my work</a><a class="btn outline" href="#contact">Get in touch</a></div>
+    </div>
+    <div class="hero-card">
+      <div class="monogram">RS</div>
+      <div><h2>Roshan Sapnar</h2><p>Mechanical Engineering Student</p></div>
+      <div class="card-foot"><span>LEARN · BUILD · GROW</span><span>2026</span></div>
+    </div>
+  </div>
+
+  <section id="about"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">01 / About</div><h2>A little about me</h2><p>Engineering mindset. Creative curiosity. Continuous learning.</p></div>
+    <div class="about-grid">
+      <div class="about-copy"><p>Hello! I’m <strong class="gold">Roshan Sapnar</strong>, a Mechanical Engineering student at Sandip Institute of Technology and Research Centre, Nashik.</p><p>I’m interested in mechanical design, computer-aided engineering and software tools that help turn ideas into practical solutions. I enjoy learning new technologies and improving through hands-on work.</p><p>This portfolio is a snapshot of my learning journey. I’ll keep adding projects, skills and experiences as I grow.</p></div>
+      <div class="facts">
+        <div class="fact"><small>Field</small><strong>Mechanical Engineering</strong></div>
+        <div class="fact"><small>Current study</small><strong>Third Year</strong></div>
+        <div class="fact"><small>Institute</small><strong>SITRC, Nashik</strong></div>
+        <div class="fact"><small>Expected graduation</small><strong>2028</strong></div>
+      </div>
+    </div>
+  </div></section>
+
+  <section id="skills"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">02 / Skills</div><h2>Tools I’m learning</h2><p>A growing toolkit across engineering and digital technology.</p></div>
+    <div class="skills">
+      <div class="skill"><h3>Engineering Design</h3><p>AutoCAD · Mechanical drawing · 3D design fundamentals</p></div>
+      <div class="skill"><h3>Simulation</h3><p>ANSYS · Static structural analysis fundamentals</p></div>
+      <div class="skill"><h3>Productivity</h3><p>MS Word · Excel · PowerPoint</p></div>
+      <div class="skill"><h3>Data & Analytics</h3><p>Power BI · Data presentation fundamentals</p></div>
+      <div class="skill"><h3>Programming</h3><p>Python basics · Problem-solving fundamentals</p></div>
+      <div class="skill"><h3>Learning mindset</h3><p>Communication · Self-learning · Teamwork</p></div>
+    </div>
+  </div></section>
+
+  <section id="projects"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">03 / Projects</div><h2>Selected work</h2><p>Project cards are ready for your real work and demonstrations.</p></div>
+    <div class="projects">
+      <article class="project"><div class="tag">Mechanical · CAD</div><h3>Mechanical Design Project</h3><p>Add your project title, objective, design screenshots and the tools you used here.</p></article>
+      <article class="project"><div class="tag">Simulation · ANSYS</div><h3>Static Structural Analysis</h3><p>Add the component studied, boundary conditions, analysis summary and results you can share.</p></article>
+      <article class="project"><div class="tag">Programming · Python</div><h3>Student Management System</h3><p>A place to showcase a Python project for managing student names, roll numbers and marks.</p></article>
+      <article class="project"><div class="tag">Data · Power BI</div><h3>Data Dashboard</h3><p>Add a dashboard screenshot and explain the dataset, key insights and visualisations.</p></article>
+    </div>
+    <p class="note">Note: These are editable project placeholders, not claims that the projects are completed. Replace them with your actual work.</p>
+  </div></section>
+
+  <section id="education"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">04 / Education</div><h2>My learning journey</h2></div>
+    <div class="timeline">
+      <div class="timeline-item"><h3>Bachelor’s Degree · Mechanical Engineering</h3><p>Sandip Institute of Technology and Research Centre, Mahiravani, Nashik</p><p>Currently studying · Expected completion: 2028</p></div>
+      <div class="timeline-item"><h3>Technical skill development</h3><p>Building knowledge in CAD, engineering simulation, office tools, data analytics and Python.</p></div>
+    </div>
+  </div></section>
+
+  <section id="contact"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">05 / Contact</div><h2>Let’s connect</h2><p>For professional opportunities, collaborations or a friendly conversation.</p></div>
+    <div class="contact-grid">
+      <div class="contact-card"><h3 class="gold">Get in touch</h3><p>Interested in connecting? Update the details below with your preferred public contact information.</p><div class="contact-links"><a class="btn primary" href="mailto:your.email@example.com">Email me</a><a class="btn outline" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></div></div>
+      <div class="contact-card"><h3 class="gold">Social</h3><p>Instagram: @_roshuu_0910_</p><p>Location: Nashik, Maharashtra, India</p><p class="note">Replace the sample email and LinkedIn link with your own public profile links before publishing.</p></div>
+    </div>
+  </div></section>
+</main>
+<footer><div class="wrap"><span>© <span id="year"></span> Roshan Sapnar. All rights reserved.</span><span>Designed with <span class="gold">✦</span> in Black & Gold</span></div></footer>
+<script>
+  const menuBtn=document.getElementById('menuBtn');
+  const navLinks=document.getElementById('navLinks');
+  menuBtn.addEventListener('click',()=>{const open=navLinks.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(open));});
+  navLinks.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{navLinks.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');}));
+  document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
